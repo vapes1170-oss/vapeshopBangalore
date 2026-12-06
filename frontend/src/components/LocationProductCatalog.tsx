@@ -147,7 +147,7 @@ export default function LocationProductCatalog({ locationName }: Props) {
 
                 {/* WhatsApp Order Button tailored to Location */}
                 <a
-                  href={`https://wa.me/916265321741?text=${encodeURIComponent(`Hi Vape Shop Bangalore, I want to order ${p.name} for ₹${p.price.toLocaleString('en-IN')} in ${locationName}`)}`}
+                  href={`https://wa.me/918858521370?text=${encodeURIComponent(`Hi Vape Shop Bangalore, I want to order ${p.name} for ₹${p.price.toLocaleString('en-IN')} in ${locationName}`)}`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="w-full bg-[#b4f733] hover:bg-[#c8ff3d] text-black font-extrabold text-[11px] sm:text-sm py-2 sm:py-2.5 px-2 rounded-full flex items-center justify-center gap-1.5 transition duration-200 shadow-md hover:shadow-[0_0_20px_rgba(180,247,51,0.4)] active:scale-95 whitespace-nowrap"
