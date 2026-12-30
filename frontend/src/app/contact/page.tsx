@@ -29,11 +29,11 @@ export default function ContactPage() {
     '@type': 'ContactPage',
     name: 'Contact Vape Shop Bangalore',
     description: 'Get in touch with Vape Shop Bangalore for fast same-day vape delivery and verified products.',
-    url: 'https://www.vapeshopsbangalore.com/contact',
+    url: 'https://www.vapeshopsinbangalore.com/contact',
     mainEntity: {
       '@type': 'LocalBusiness',
       name: 'Vape Shop Bangalore',
-      image: 'https://www.vapeshopsbangalore.com/logo.png',
+      image: 'https://www.vapeshopsinbangalore.com/logo.png',
       telephone: '+918858521370',
       priceRange: '₹₹',
       address: {

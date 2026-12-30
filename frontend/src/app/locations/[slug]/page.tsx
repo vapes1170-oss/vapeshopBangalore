@@ -49,7 +49,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     };
   }
 
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.vapeshopsbangalore.com';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.vapeshopsinbangalore.com';
 
   return {
     title: `${loc.title} | Vape Shop Bangalore`,
@@ -94,7 +94,7 @@ export default async function LocationPage({ params }: Props) {
         '@type': 'LocalBusiness',
         name: `Vape Shop Bangalore - ${loc.name}`,
         description: loc.metaDesc,
-        url: `https://www.vapeshopsbangalore.com/locations/${loc.slug}`,
+        url: `https://www.vapeshopsinbangalore.com/locations/${loc.slug}`,
         telephone: '+918858521370',
         priceRange: '₹₹',
         address: {
@@ -124,7 +124,7 @@ export default async function LocationPage({ params }: Props) {
         itemListElement: products.map((p, idx) => ({
           '@type': 'ListItem',
           position: idx + 1,
-          url: `https://www.vapeshopsbangalore.com/products/${p.slug}`,
+          url: `https://www.vapeshopsinbangalore.com/products/${p.slug}`,
           name: p.name,
           image: p.image,
           offers: {

@@ -4,7 +4,7 @@ import { blogs } from '@/data/blogs';
 import { bangaloreLocations } from '@/data/locations';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.vapeshopsbangalore.com';
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://www.vapeshopsinbangalore.com';
   const currentDate = new Date().toISOString();
 
   // Static core routes (only real, existing pages)

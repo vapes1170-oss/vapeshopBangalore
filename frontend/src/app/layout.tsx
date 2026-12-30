@@ -9,7 +9,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.vapeshopsbangalore.com"),
+  metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL || "https://www.vapeshopsinbangalore.com"),
   title: {
     default: "Vape Shop Bangalore | Bangalore's #1 Most Trusted Vape Destination",
     template: "%s | Vape Shop Bangalore",
@@ -100,10 +100,10 @@ export default function RootLayout({
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://www.vapeshopsbangalore.com/#organization",
+        "@id": "https://www.vapeshopsinbangalore.com/#organization",
         "name": "Vape Shop Bangalore",
-        "url": "https://www.vapeshopsbangalore.com",
-        "logo": "https://www.vapeshopsbangalore.com/icon-512.png",
+        "url": "https://www.vapeshopsinbangalore.com",
+        "logo": "https://www.vapeshopsinbangalore.com/icon-512.png",
         "description": "Bangalore's most trusted destination for authentic vapes, pod systems and accessories.",
         "sameAs": [
           "https://instagram.com/vapeshopbangalore",
@@ -112,9 +112,9 @@ export default function RootLayout({
       },
       {
         "@type": "LocalBusiness",
-        "@id": "https://www.vapeshopsbangalore.com/#localbusiness",
+        "@id": "https://www.vapeshopsinbangalore.com/#localbusiness",
         "name": "Vape Shop Bangalore",
-        "image": "https://www.vapeshopsbangalore.com/Bangalore%E2%80%99s%20Neon%20Vape%20Destination.png",
+        "image": "https://www.vapeshopsinbangalore.com/Bangalore%E2%80%99s%20Neon%20Vape%20Destination.png",
         "telephone": "+91-8858521370",
         "priceRange": "₹₹",
         "address": {
@@ -158,15 +158,15 @@ export default function RootLayout({
       },
       {
         "@type": "WebSite",
-        "@id": "https://www.vapeshopsbangalore.com/#website",
-        "url": "https://www.vapeshopsbangalore.com",
+        "@id": "https://www.vapeshopsinbangalore.com/#website",
+        "url": "https://www.vapeshopsinbangalore.com",
         "name": "Vape Shop Bangalore",
         "publisher": {
-          "@id": "https://www.vapeshopsbangalore.com/#organization"
+          "@id": "https://www.vapeshopsinbangalore.com/#organization"
         },
         "potentialAction": {
           "@type": "SearchAction",
-          "target": "https://www.vapeshopsbangalore.com/search?q={search_term_string}",
+          "target": "https://www.vapeshopsinbangalore.com/search?q={search_term_string}",
           "query-input": "required name=search_term_string"
         }
       }
